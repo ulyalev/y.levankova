@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    background-color: lightgray;
+    color: black;
+}
+
+.title {
+    text-align: center;
+    color: rgb(115, 9, 202);
+}
+
+#photo {
+    border: 22px solid gray;
+}
+
+.info {
+    font-size: 18px;
+    color: darkgreen;
+}
+
+.menu {
+    color: brown;
+}
+
+.link {
+    color: blue;
+}
+
+.link:hover {
+    color: red;
+}
